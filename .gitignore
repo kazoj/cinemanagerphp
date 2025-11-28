@@ -1,0 +1,5 @@
+# Ignorer le fichier contenant le vrai mot de passe
+includes/db_config.php
+
+# Ignorer les fichiers système Mac
+.DS_Store

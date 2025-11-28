@@ -1,0 +1,160 @@
+/* --- Base Styles --- */
+body {
+    background-color: #141414; /* Netflix Dark */
+    color: #f0f0f0; /* Light text for contrast */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: #000000 !important; /* Deep black */
+    border-bottom: 1px solid #333;
+    padding: 1rem 0;
+}
+.navbar-brand {
+    font-weight: 700;
+    color: #E50914 !important; /* Cinema Red */
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+.navbar-brand:hover {
+    color: #ff3333 !important;
+}
+
+/* --- Buttons --- */
+.btn-primary, .btn-danger {
+    background-color: #E50914; /* Primary Red */
+    border-color: #E50914;
+    font-weight: 600;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.btn-primary:hover, .btn-danger:hover {
+    background-color: #b20710; /* Darker Red on hover */
+    border-color: #b20710;
+}
+.btn-outline-light {
+    color: #f0f0f0;
+    border-color: #f0f0f0;
+}
+.btn-outline-light:hover {
+    background-color: #f0f0f0;
+    color: #141414;
+}
+
+/* --- Cards (Film & Details) --- */
+.card {
+    background-color: #1f1f1f; /* Dark grey for cards */
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px); /* Slight lift */
+    box-shadow: 0 8px 16px rgba(229, 9, 20, 0.2); /* Red glow */
+}
+.card-title {
+    color: #E50914; /* Red for titles */
+    font-weight: 600;
+}
+.card-text {
+    color: #bbb;
+}
+
+/* --- Hero Section (Accueil) --- */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #fff;
+    border-radius: 0 0 15px 15px;
+}
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #E50914;
+}
+.hero-section p {
+    font-size: 1.3rem;
+    color: #ddd;
+}
+
+/* --- Details Page specifics --- */
+.movie-poster-placeholder {
+    background: linear-gradient(45deg, #222, #111);
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 5rem;
+    border-radius: 8px 0 0 8px;
+}
+.session-card {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    border-left: 5px solid #E50914; /* Red accent on left */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background-color 0.2s ease;
+}
+.session-card:hover {
+    background-color: #2a2a2a;
+}
+.session-time {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #f0f0f0;
+}
+.session-date {
+    font-size: 0.9rem;
+    color: #bbb;
+}
+.session-room {
+    font-size: 1.1rem;
+    color: #E50914;
+    font-weight: 600;
+}
+.session-places {
+    background-color: #333;
+    color: #E50914;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+.alert-info {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #bbb;
+}
+
+.btn-ticket {
+    background: linear-gradient(45deg, #FFD700, #FFA500); 
+    border: none;
+    color: #000; 
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 50px; 
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3); 
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+
+.btn-ticket:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5); 
+    background: linear-gradient(45deg, #ffe066, #ffcc00);
+    color: #000;
+}
